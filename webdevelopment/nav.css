@@ -1,7 +1,7 @@
 /*
   Name: Spencer Niemeyer
   File: nav.css
-  Date: 11/5/2026
+  Date: 11/26/2026
   Course: IS_LT 4355
   Description: Styles for header and footer of portfolio website.
 */
@@ -69,7 +69,8 @@ header {
     width: 150px;
 }
 
-.dropdown:hover .submenu {
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
     display: block;
 }
 
@@ -166,7 +167,8 @@ footer a {
         display: none;
     }
 
-    .dropdown:hover .submenu {
+    .dropdown:hover .submenu,
+    .dropdown:focus-within .submenu {
         display: none;
     }
 
